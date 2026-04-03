@@ -1,0 +1,55 @@
+{
+  "name": "Branch",
+  "type": "object",
+  "properties": {
+    "name_ar": {
+      "type": "string",
+      "description": "Arabic name of the branch"
+    },
+    "name_en": {
+      "type": "string",
+      "description": "English name of the branch"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Branch phone number"
+    },
+    "address_ar": {
+      "type": "string",
+      "description": "Arabic address"
+    },
+    "address_en": {
+      "type": "string",
+      "description": "English address"
+    },
+    "latitude": {
+      "type": "number",
+      "description": "Branch latitude"
+    },
+    "longitude": {
+      "type": "number",
+      "description": "Branch longitude"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    },
+    "is_open": {
+      "type": "boolean",
+      "default": true,
+      "description": "Whether the branch is currently open or closed"
+    },
+    "working_hours": {
+      "type": "string",
+      "description": "Working hours description"
+    },
+    "dashboard_username": {
+      "type": "string",
+      "description": "Username for branch dashboard login"
+    }
+  },
+  "required": [
+    "name_ar",
+    "phone"
+  ]
+}

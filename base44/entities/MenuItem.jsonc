@@ -1,0 +1,67 @@
+{
+  "name": "MenuItem",
+  "type": "object",
+  "properties": {
+    "name_ar": {
+      "type": "string",
+      "description": "Arabic name of the menu item"
+    },
+    "name_en": {
+      "type": "string",
+      "description": "English name of the menu item"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "plates",
+        "sandwiches",
+        "sarukh_saj",
+        "hot_drinks",
+        "cold_drinks",
+        "fresh_juices",
+        "additions",
+        "bread",
+        "matbaq_maasub"
+      ],
+      "description": "Menu category"
+    },
+    "price": {
+      "type": "number",
+      "description": "Price in SAR (includes 15% VAT)"
+    },
+    "calories": {
+      "type": "number",
+      "description": "Calorie count"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "URL of the item image"
+    },
+    "description": {
+      "type": "string",
+      "description": "Item description"
+    },
+    "is_available": {
+      "type": "boolean",
+      "default": true,
+      "description": "Whether the item is currently available"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether the item is featured/promoted"
+    },
+    "custom_additions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Custom additions available for this item"
+    }
+  },
+  "required": [
+    "name_ar",
+    "category",
+    "price"
+  ]
+}
